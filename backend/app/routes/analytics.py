@@ -90,7 +90,6 @@ def aircraft_anomalies():
             status_code=500,
             detail=str(error)
         )
-    
 @router.get("/historical/snapshots")
 def historical_snapshots():
     try:
