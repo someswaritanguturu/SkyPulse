@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkyPulse | Flight Intelligence</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Leaflet CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>✈ SkyPulse</h2>
+            <p>Flight Intelligence</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="#" class="nav-link active">
+                ◈ Overview
+            </a>
+
+            <a href="#map-section" class="nav-link">
+                ◉ Live Tracking
+            </a>
+
+            <a href="#analytics-section" class="nav-link">
+                ▥ Analytics
+            </a>
+
+            <a href="#airport-section" class="nav-link">
+                ⌖ Airports
+            </a>
+
+            <a href="#historical-section" class="nav-link">
+                ◷ Historical Analytics
+            </a>
+
+            <a href="#hotspot-section" class="nav-link">
+                ◉ Flight Hotspots
+            </a>
+
+            <a href="#anomaly-section" class="nav-link">
+                ⚠ Anomalies
+            </a>
+
+            <a href="#pipeline-section" class="nav-link">
+                ⟳ Pipeline Monitor
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>GLOBAL FLIGHT INTELLIGENCE</p>
+            <span>SkyPulse v1.0</span>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="top-header">
+
+            <div>
+                <h1>Flight Intelligence Dashboard</h1>
+                <p>Real-time global aircraft monitoring and analytics</p>
+            </div>
+
+            <div class="header-status">
+                <span class="live-indicator">LIVE SYSTEM</span>
+            </div>
+
+        </header>
+
+
+        <!-- OVERVIEW -->
+        <section class="overview-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Global Flight Overview</h2>
+                    <p>Current aircraft activity across the world</p>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-label">Total Aircraft</div>
+                    <div class="stat-value" id="total-aircraft">--</div>
+                    <div class="stat-description">Aircraft detected</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-label">Countries</div>
+                    <div class="stat-value" id="total-countries">--</div>
+                    <div class="stat-description">Countries represented</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-label">Airborne</div>
+                    <div class="stat-value" id="airborne">--</div>
+                    <div class="stat-description">Aircraft in flight</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-label">On Ground</div>
+                    <div class="stat-value" id="on-ground">--</div>
+                    <div class="stat-description">Aircraft on ground</div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LIVE FLIGHT MAP -->
+        <section class="panel" id="map-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Global Flight Tracking</h2>
+                    <p>Live geographical distribution of aircraft</p>
+                </div>
+
+                <span class="live-indicator">LIVE TRACKING</span>
+            </div>
+
+            <div id="flight-map"></div>
+
+        </section>
+
+
+        <!-- COUNTRY ANALYTICS -->
+        <section class="panel" id="analytics-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Country Traffic Analytics</h2>
+                    <p>Aircraft activity grouped by country</p>
+                </div>
+            </div>
+
+            <div class="analytics-grid">
+
+                <div class="chart-card">
+                    <h3>Aircraft by Country</h3>
+                    <div id="country-chart"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AIRPORT ANALYTICS -->
+        <section class="panel" id="airport-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Airport Activity</h2>
+                    <p>Aircraft activity across major airport regions</p>
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <h3>Airport Traffic Distribution</h3>
+                <div id="airport-chart"></div>
+            </div>
+
+        </section>
+
+
+        <!-- HISTORICAL ANALYTICS -->
+        <section class="panel" id="historical-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Historical Flight Intelligence</h2>
+                    <p>Analysis of stored aircraft observations and traffic patterns</p>
+                </div>
+
+                <span class="live-indicator">HISTORICAL DATA</span>
+            </div>
+
+            <div class="historical-grid">
+
+                <!-- SNAPSHOT TRENDS -->
+                <div class="historical-card">
+
+                    <h3>Aircraft Snapshot Trends</h3>
+
+                    <p>
+                        Aircraft observations across collection snapshots
+                    </p>
+
+                    <div id="historical-snapshot-chart"></div>
+
+                </div>
+
+
+                <!-- COUNTRY TRAFFIC -->
+                <div class="historical-card">
+
+                    <h3>Country-wise Historical Traffic</h3>
+
+                    <p>
+                        Cumulative aircraft observations by country
+                    </p>
+
+                    <div id="historical-country-chart"></div>
+
+                </div>
+
+
+                <!-- INDIA VS USA -->
+                <div class="historical-card">
+
+                    <h3>India vs United States</h3>
+
+                    <p>
+                        Aircraft observations across snapshots
+                    </p>
+
+                    <div id="historical-comparison-chart"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- DATA QUALITY -->
+            <div class="historical-quality">
+
+                <h3>Historical Data Quality</h3>
+
+                <p>
+                    Validation summary across stored aircraft records
+                </p>
+
+                <div
+                    id="historical-quality-cards"
+                    class="quality-grid"
+                >
+                    <p>Loading historical quality metrics...</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FLIGHT HOTSPOTS -->
+        <section class="panel" id="hotspot-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Flight Density Hotspots</h2>
+                    <p>Geographical regions with concentrated aircraft activity</p>
+                </div>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Hotspot Latitude</th>
+                            <th>Hotspot Longitude</th>
+                            <th>Aircraft Count</th>
+                            <th>Average Speed</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="hotspot-table">
+                        <tr>
+                            <td colspan="4">Loading hotspot data...</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ANOMALY DETECTION -->
+        <section class="panel" id="anomaly-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Anomaly Detection</h2>
+                    <p>Unusual aircraft activity and detected data anomalies</p>
+                </div>
+
+                <span class="live-indicator">MONITORING</span>
+            </div>
+
+            <div class="anomaly-summary">
+
+                <div class="stat-card">
+                    <div class="stat-label">Detected Anomalies</div>
+                    <div class="stat-value" id="anomaly-count">--</div>
+                    <div class="stat-description">Current anomaly records</div>
+                </div>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Aircraft</th>
+                            <th>Country</th>
+                            <th>Velocity</th>
+                            <th>Altitude</th>
+                            <th>Anomaly</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="anomaly-table">
+                        <tr>
+                            <td colspan="5">Loading anomaly data...</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- DATA PIPELINE MONITOR -->
+        <section class="panel" id="pipeline-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Data Pipeline Monitor</h2>
+                    <p>Monitoring data collection and processing activity</p>
+                </div>
+
+                <span class="live-indicator">PIPELINE STATUS</span>
+            </div>
+
+            <div id="pipeline-info">
+                <p>Loading pipeline information...</p>
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+
+            <p>
+                SkyPulse © 2026 · Global Flight Intelligence Platform
+            </p>
+
+            <span>
+                Built with Python · FastAPI · PostgreSQL · JavaScript
+            </span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- LEAFLET JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- PLOTLY -->
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+
+<!-- DASHBOARD JS -->
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
