@@ -1,108 +1,108 @@
 {
     "overview": [
         {
-            "total_aircraft": 29100,
-            "airborne_aircraft": 23407,
-            "ground_aircraft": 5693,
-            "average_speed_mps": "136.47",
-            "average_altitude_m": "6451.66"
+            "total_aircraft": 29182,
+            "airborne_aircraft": 23431,
+            "ground_aircraft": 5751,
+            "average_speed_mps": "136.09",
+            "average_altitude_m": "6445.48"
         }
     ],
     "country_traffic": [
         {
             "origin_country": "United States",
-            "aircraft_count": 9884,
-            "average_speed_mps": "127.94",
-            "airborne_count": 7996
+            "aircraft_count": 9888,
+            "average_speed_mps": "127.69",
+            "airborne_count": 7991
         },
         {
             "origin_country": "China",
-            "aircraft_count": 2280,
-            "average_speed_mps": "176.24",
-            "airborne_count": 2118
+            "aircraft_count": 2293,
+            "average_speed_mps": "176.00",
+            "airborne_count": 2128
         },
         {
             "origin_country": "United Kingdom",
-            "aircraft_count": 1017,
-            "average_speed_mps": "122.90",
-            "airborne_count": 758
+            "aircraft_count": 1025,
+            "average_speed_mps": "122.62",
+            "airborne_count": 764
         },
         {
             "origin_country": "Canada",
-            "aircraft_count": 931,
-            "average_speed_mps": "109.00",
-            "airborne_count": 566
+            "aircraft_count": 933,
+            "average_speed_mps": "108.66",
+            "airborne_count": 564
         },
         {
             "origin_country": "Australia",
-            "aircraft_count": 909,
-            "average_speed_mps": "88.54",
-            "airborne_count": 591
+            "aircraft_count": 912,
+            "average_speed_mps": "87.22",
+            "airborne_count": 579
         },
         {
             "origin_country": "India",
-            "aircraft_count": 799,
-            "average_speed_mps": "146.76",
-            "airborne_count": 681
+            "aircraft_count": 800,
+            "average_speed_mps": "146.43",
+            "airborne_count": 679
         },
         {
             "origin_country": "Germany",
-            "aircraft_count": 749,
-            "average_speed_mps": "111.70",
-            "airborne_count": 552
+            "aircraft_count": 754,
+            "average_speed_mps": "111.82",
+            "airborne_count": 557
         },
         {
             "origin_country": "Turkey",
-            "aircraft_count": 706,
-            "average_speed_mps": "159.33",
-            "airborne_count": 609
+            "aircraft_count": 707,
+            "average_speed_mps": "159.34",
+            "airborne_count": 608
         },
         {
             "origin_country": "United Arab Emirates",
             "aircraft_count": 593,
-            "average_speed_mps": "182.36",
-            "airborne_count": 553
+            "average_speed_mps": "183.53",
+            "airborne_count": 556
         },
         {
             "origin_country": "Brazil",
-            "aircraft_count": 585,
-            "average_speed_mps": "155.27",
-            "airborne_count": 562
+            "aircraft_count": 589,
+            "average_speed_mps": "153.48",
+            "airborne_count": 565
         }
     ],
     "flight_status": [
         {
             "aircraft_status": "On Ground",
-            "aircraft_count": 5693
+            "aircraft_count": 5751
         },
         {
             "aircraft_status": "Airborne",
-            "aircraft_count": 23407
+            "aircraft_count": 23431
         }
     ],
     "altitude_distribution": [
         {
             "altitude_band": "Below 3,000 m",
-            "aircraft_count": 7584
+            "aircraft_count": 7596
         },
         {
             "altitude_band": "3,000 - 6,000 m",
-            "aircraft_count": 2460
+            "aircraft_count": 2468
         },
         {
             "altitude_band": "6,000 - 9,000 m",
-            "aircraft_count": 2963
+            "aircraft_count": 2952
         },
         {
             "altitude_band": "Above 9,000 m",
-            "aircraft_count": 10250
+            "aircraft_count": 10261
         }
     ],
     "hourly_activity": [
         {
             "observation_hour": "2026-12-28 15:00:00+05:30",
-            "total_observations": 6375,
-            "unique_aircraft": 6375
+            "total_observations": 12785,
+            "unique_aircraft": 6945
         },
         {
             "observation_hour": "2026-12-28 14:00:00+05:30",
@@ -148,73 +148,73 @@
     "speed_analytics": [
         {
             "origin_country": "United States",
-            "aircraft_count": 7996,
+            "aircraft_count": 7991,
             "minimum_speed_mps": "0.00",
             "maximum_speed_mps": "1326.62",
-            "average_speed_mps": "156.68"
+            "average_speed_mps": "156.53"
         },
         {
             "origin_country": "China",
-            "aircraft_count": 2118,
+            "aircraft_count": 2128,
             "minimum_speed_mps": "0.00",
             "maximum_speed_mps": "343.22",
-            "average_speed_mps": "188.18"
+            "average_speed_mps": "188.08"
         },
         {
             "origin_country": "United Kingdom",
-            "aircraft_count": 758,
+            "aircraft_count": 764,
             "minimum_speed_mps": "0.00",
-            "maximum_speed_mps": "325.92",
-            "average_speed_mps": "162.79"
+            "maximum_speed_mps": "326.26",
+            "average_speed_mps": "162.25"
         },
         {
             "origin_country": "India",
-            "aircraft_count": 681,
+            "aircraft_count": 679,
             "minimum_speed_mps": "0.00",
             "maximum_speed_mps": "307.62",
-            "average_speed_mps": "170.42"
+            "average_speed_mps": "170.68"
         },
         {
             "origin_country": "Turkey",
-            "aircraft_count": 609,
+            "aircraft_count": 608,
             "minimum_speed_mps": "0.00",
             "maximum_speed_mps": "1239.88",
-            "average_speed_mps": "183.21"
+            "average_speed_mps": "183.73"
         },
         {
             "origin_country": "Australia",
-            "aircraft_count": 591,
+            "aircraft_count": 579,
             "minimum_speed_mps": "0.00",
             "maximum_speed_mps": "2285.30",
-            "average_speed_mps": "130.89"
-        },
-        {
-            "origin_country": "Canada",
-            "aircraft_count": 566,
-            "minimum_speed_mps": "0.00",
-            "maximum_speed_mps": "315.19",
-            "average_speed_mps": "174.06"
+            "average_speed_mps": "131.07"
         },
         {
             "origin_country": "Brazil",
-            "aircraft_count": 562,
+            "aircraft_count": 565,
             "minimum_speed_mps": "3.00",
             "maximum_speed_mps": "264.99",
-            "average_speed_mps": "160.44"
+            "average_speed_mps": "158.82"
         },
         {
-            "origin_country": "United Arab Emirates",
-            "aircraft_count": 553,
-            "minimum_speed_mps": "3.60",
-            "maximum_speed_mps": "315.42",
-            "average_speed_mps": "194.33"
+            "origin_country": "Canada",
+            "aircraft_count": 564,
+            "minimum_speed_mps": "0.00",
+            "maximum_speed_mps": "315.19",
+            "average_speed_mps": "174.01"
         },
         {
             "origin_country": "Germany",
-            "aircraft_count": 552,
+            "aircraft_count": 557,
             "minimum_speed_mps": "0.00",
             "maximum_speed_mps": "315.29",
-            "average_speed_mps": "147.21"
+            "average_speed_mps": "146.95"
+        },
+        {
+            "origin_country": "United Arab Emirates",
+            "aircraft_count": 556,
+            "minimum_speed_mps": "3.60",
+            "maximum_speed_mps": "315.42",
+            "average_speed_mps": "194.54"
         }
     ]
 }
