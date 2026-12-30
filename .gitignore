@@ -37,3 +37,11 @@ logs/
 # ==============================
 .DS_Store
 Thumbs.db
+
+# Local working files
+analytics/sql/analytics_engine.py
+frontend/index_backup.html
+
+# Local working files
+analytics/sql/analytics_engine.py
+frontend/index_backup.html
