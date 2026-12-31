@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="https://someswaritanguturu.github.io/SkyPulse/">
+    <img src="https://img.shields.io/badge/Live_Demo-Open_SkyPulse-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
 # SkyPulse ✈️
 ### Global Flight Intelligence & Real-Time Data Engineering Platform
 
