@@ -4,7 +4,7 @@
 // ============================================================
 
 // 1. CONFIGURATION
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = window.SKYPULSE_API_BASE || "http://127.0.0.1:8000";
 let flightMap = null;
 let aircraftMarkers = null;
 
@@ -118,17 +118,39 @@ function initializeMap() {
 
     if (flightMap) return;
 
-    flightMap = L.map("flight-map").setView([25, 10], 2);
+    flightMap = L.map("flight-map", {
+    dragging: true,
+    touchZoom: true,
+    scrollWheelZoom: true,
+    doubleClickZoom: true
+}).setView([20, 0], 3.5);
+
+    const worldBounds = L.latLngBounds(
+        [-85.05112878, -180],
+        [85.05112878, 180]
+    );
 
     L.tileLayer(
         "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
         {
             attribution: "&copy; OpenStreetMap contributors",
-            maxZoom: 19
+            maxZoom: 19,
+            noWrap: true,
+            bounds: worldBounds
         }
     ).addTo(flightMap);
 
     aircraftMarkers = L.layerGroup().addTo(flightMap);
+    flightMap.dragging.enable();
+
+    // Recalculate map dimensions when Live Tracking is opened
+document.querySelectorAll('a[href="#map-section"]').forEach(link => {
+    link.addEventListener("click", () => {
+        setTimeout(() => {
+            flightMap.invalidateSize(true);
+        }, 300);
+    });
+});
 
     console.log("SkyPulse flight map initialized.");
 }

@@ -10,28 +10,35 @@
 ========================= */
 
 :root {
-    --bg-primary: #080f1c;
-    --bg-secondary: #0d1929;
-    --bg-card: #111f32;
-    --bg-hover: #192b42;
+    /* Lavender Sky - Backgrounds */
+    --bg-primary: #F8F5FA;
+    --bg-secondary: #EEE9F4;
+    --bg-card: #FFFFFF;
+    --bg-hover: #E8E0F0;
 
-    --accent: #38bdf8;
-    --accent-dark: #0284c7;
-    --accent-glow: rgba(56, 189, 248, 0.15);
+    /* Lavender accents */
+    --accent: #82719F;
+    --accent-dark: #66547F;
+    --accent-glow: rgba(168, 155, 197, 0.20);
 
-    --text-primary: #f1f5f9;
-    --text-secondary: #94a3b8;
-    --text-muted: #64748b;
+    /* Typography */
+    --text-primary: #342B45;
+    --text-secondary: #665D75;
+    --text-muted: #877E95;
 
-    --success: #22c55e;
-    --danger: #ef4444;
-    --warning: #f59e0b;
+    /* Status colours */
+    --success: #26966B;
+    --danger: #D95365;
+    --warning: #C58A35;
 
-    --border: rgba(148, 163, 184, 0.13);
+    /* Borders */
+    --border: rgba(81, 70, 107, 0.15);
 
+    /* Existing layout settings - unchanged */
     --radius: 14px;
     --transition: all 0.25s ease;
 }
+
 
 
 /* =========================
@@ -68,8 +75,8 @@ a {
 }
 
 ::selection {
-    background: var(--accent);
-    color: #07111f;
+    background: #A89BC5;
+    color: var(--text-primary);
 }
 
 
@@ -232,9 +239,9 @@ header p,
 .stat-box,
 .summary-card {
     background: linear-gradient(
-        145deg,
-        #14243a,
-        #0e1a2b
+    145deg,
+    #FFFFFF,
+    #EEE9F4
     );
     border: 1px solid var(--border);
     border-radius: var(--radius);
@@ -337,7 +344,7 @@ section > p,
 
 .leaflet-popup-content-wrapper,
 .leaflet-popup-tip {
-    background: #14243a;
+    background: #FFFFFF;
     color: var(--text-primary);
 }
 
@@ -347,11 +354,43 @@ section > p,
 }
 
 .leaflet-control-zoom a {
-    background: #14243a !important;
+    background: #FFFFFF !important;
     color: var(--accent) !important;
     border-color: var(--border) !important;
 }
 
+/* PIPELINE STAGE INTELLIGENCE */
+#pipeline-info {
+    color: #342B45 !important;
+}
+
+#pipeline-info .stage-intel-card {
+    background: #FFFFFF !important;
+    border: 1px solid #E5DFEC !important;
+    color: #342B45 !important;
+    box-shadow: 0 4px 14px rgba(81,70,107,.06);
+}
+
+#pipeline-info .stage-intel-card span,
+#pipeline-info .stage-intel-subtitle {
+    color: #665D75 !important;
+}
+
+#pipeline-info .stage-intel-card strong {
+    color: #66547F !important;
+}
+
+#pipeline-info .stage-intel-charts > div {
+    background: #FFFFFF !important;
+    border: 1px solid #E5DFEC !important;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+#pipeline-info .stage-intel-charts h3,
+#pipeline-info > h3 {
+    color: #342B45 !important;
+}
 
 /* =========================
    10. PLOTLY CHARTS
@@ -385,7 +424,7 @@ table {
 }
 
 thead {
-    background: rgba(56, 189, 248, 0.07);
+    background: #EEE9F4;
 }
 
 th {
@@ -398,7 +437,7 @@ th {
 }
 
 td {
-    color: #cbd5e1;
+    color: var(--text-primary);
     font-size: 12px;
     padding: 14px 15px;
     border-bottom: 1px solid var(--border);
@@ -409,7 +448,7 @@ tbody tr {
 }
 
 tbody tr:hover {
-    background: rgba(56, 189, 248, 0.045);
+    background: rgba(168, 155, 197, 0.12);
 }
 
 tbody tr:last-child td {
@@ -486,8 +525,8 @@ tbody tr:last-child td {
 .pipeline-stat {
     background: linear-gradient(
         145deg,
-        #14243a,
-        #0d1929
+        #FFFFFF,
+        #EEE9F4
     );
     border: 1px solid var(--border);
     border-radius: 12px;
@@ -707,7 +746,7 @@ tbody tr:last-child td {
 }
 
 .historical-card {
-    background: linear-gradient(145deg, #14243a, #0d1929);
+    background: linear-gradient(145deg, #FFFFFF, #EEE9F4);
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 18px;
@@ -746,7 +785,7 @@ tbody tr:last-child td {
 }
 
 .quality-card {
-    background: #14243a;
+    background: #FFFFFF;
     border: 1px solid var(--border);
     border-radius: 10px;
     padding: 17px;
@@ -778,4 +817,72 @@ tbody tr:last-child td {
     .quality-grid {
         grid-template-columns: 1fr;
     }
+}
+/* FIX: Improve visibility of all Plotly chart text */
+.js-plotly-plot .xtick text,
+.js-plotly-plot .ytick text,
+.js-plotly-plot .gtitle,
+.js-plotly-plot .g-xtitle text,
+.js-plotly-plot .g-ytitle text,
+.js-plotly-plot .legend text,
+.js-plotly-plot .infolayer text {
+    fill: #342B45 !important;
+    color: #342B45 !important;
+    opacity: 1 !important;
+    font-weight: 500 !important;
+}
+
+/* Make chart axis labels slightly clearer */
+.js-plotly-plot .xtick text,
+.js-plotly-plot .ytick text {
+    font-size: 12px !important;
+}
+/* SKY PULSE - LAVENDER MAP */
+#flight-map,
+.leaflet-container {
+    background: #EEE9F4 !important;
+    border: 1px solid rgba(81, 70, 107, 0.15);
+    border-radius: 14px;
+}
+
+.leaflet-tile {
+    outline: none;
+}
+
+.leaflet-control-zoom a {
+    background: #FFFFFF !important;
+    color: #66547F !important;
+    border-color: #DDD5E8 !important;
+}
+
+.leaflet-control-attribution {
+    background: rgba(255,255,255,.85) !important;
+    color: #665D75 !important;
+}
+
+/* SkyPulse — Fix pipeline information text visibility */
+#pipeline-info .stage-intel-subtitle,
+#pipeline-info p {
+    color: #665D75 !important;
+    opacity: 1 !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    line-height: 1.6 !important;
+}
+@media (max-width: 600px) {
+    .stage-intel-subtitle {
+        color: #665D75 !important;
+        opacity: 1 !important;
+        font-size: 12px !important;
+        line-height: 1.6 !important;
+        overflow-wrap: break-word;
+    }
+}
+#pipeline-stage-intelligence .stage-intel-subtitle {
+    display: block !important;
+    position: relative;
+    margin: 14px 0 20px !important;
+    padding-top: 8px;
+    line-height: 1.6 !important;
+    clear: both;
 }

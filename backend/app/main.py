@@ -1,4 +1,4 @@
-
+import os
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -13,17 +13,27 @@ app = FastAPI(
 
 
 # CORS Configuration
+
+allowed_origins = [
+    "http://127.0.0.1:5500",
+    "http://localhost:5500"
+]
+
+frontend_origins = os.getenv("FRONTEND_ORIGINS", "")
+
+allowed_origins.extend(
+    origin.strip()
+    for origin in frontend_origins.split(",")
+    if origin.strip()
+)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://127.0.0.1:5500",
-        "http://localhost:5500"
-    ],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 
 # Home Endpoint
 @app.get("/")
