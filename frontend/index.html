@@ -402,6 +402,13 @@
 <!-- PLOTLY -->
 <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
 
+<!-- PRODUCTION API CONFIGURATION -->
+<script>
+    if (window.location.hostname.endsWith("github.io")) {
+        window.SKYPULSE_API_BASE = "https://skypulse-2859.onrender.com";
+    }
+</script>
+
 <!-- DASHBOARD JS -->
 <script src="js/dashboard.js"></script>
 
